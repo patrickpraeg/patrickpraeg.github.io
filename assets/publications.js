@@ -34,7 +34,7 @@ window.PUBLICATIONS = [
   { t: "wp", a: "Joan E. Madia, Patrick Präg, and Christiaan Monden",
     ti: "Children's Education and Parental Longevity. Causal Evidence From Two English School-Leaving Age Reforms",
     data: ["English Longitudinal Study of Aging (ELSA)"], m: ["Natural experiment", "Regression discontinuity", "Survival analysis"],
-    l: [["pre", "10.31235/osf.io/9n8q5"], ["rep", "https://github.com/patrickpraeg/elsa-rosla-parental-mortality"]] },
+    l: [["pre", "https://osf.io/preprints/socarxiv/9n8q5_v2"], ["rep", "https://github.com/patrickpraeg/elsa-rosla-parental-mortality"]] },
   { t: "wp", a: "Patrick Präg and Alexi Gugushvili",
     ti: "Intergenerational Social Mobility and Self-Rated Health in Europe",
     data: ["European Social Survey (ESS)", "World Bank World Development Indicators (WDI)"], m: ["Diagonal reference models", "Multilevel models", "Meta-analysis"],

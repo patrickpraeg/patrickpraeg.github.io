@@ -354,7 +354,7 @@ window.PUBLICATIONS = [
     ti: "Assisted Reproductive Technologies in Europe. Towards Legal Coherence and Policy Recommendations",
     data: ["IFFS Surveillance Reports"], m: ["Policy analysis"],
     j: "deliverable for the ‘Families and Societies’ project", d: "",
-    l: [["pre", "https://doi.org/10.17605/OSF.IO/DEHXK"]] },
+    l: [["pre", "https://doi.org/10.17605/OSF.IO/DEHXK"], ["rep", "10.17605/OSF.IO/GPSPH", "Data set"], ["rep", "10.17605/OSF.IO/J3YM6", "Data manual"]] },
 
   /* ---------- Theses ---------- */
   { t: "th", a: "Patrick Präg",
